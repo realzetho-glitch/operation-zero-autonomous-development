@@ -360,7 +360,7 @@ try {
     window.__step(6.0);
     return { start, hp: g.player.health, sh: g.player.shield, taken: g.stats.taken, ez: e.pos.z, sees: e.seesPlayer, state: g.state, alive: g.player.alive };
   });
-  check('Enemy advances on the player', ai.ez < 9 - 0.5, `z ${ai.ez.toFixed(2)} (held at preferred range)`);
+  check('Enemy advances toward its preferred range', ai.ez < ai.start.ez && ai.ez > 6.9, `z ${ai.ez.toFixed(2)} start z ${ai.start.ez.toFixed(2)}`);
   check('Enemy fire damages shield/health', ai.taken > 0 && (ai.sh < ai.start.sh || ai.hp < ai.start.hp), `taken ${ai.taken.toFixed(1)}, hp ${ai.hp.toFixed(0)} sh ${ai.sh.toFixed(0)}`);
   check('Player survives standard grunt fire for 6s', ai.alive && ai.state === 'playing');
   // shield regen after clearing threats

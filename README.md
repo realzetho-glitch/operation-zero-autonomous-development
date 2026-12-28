@@ -126,6 +126,7 @@ src/
     input.js               keyboard, mouse, pointer lock, touch controls
     hud.js                 HUD updates, menus, modals, results, minimap, settings UI
 tests/
+  flow.mjs                 boot flow audit (menu → deploy → FPS/TPS toggle)
   smoke.mjs                headless end-to-end gameplay test (128 checks)
   touch.mjs                tablet / touch-control test (33 checks)
   visual.mjs               deterministic screenshot capture for desktop/tablet

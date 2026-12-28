@@ -480,15 +480,15 @@
     },
     {
       "section": "Enemy AI, damage to player & shield regen",
-      "name": "Enemy advances on the player",
+      "name": "Enemy advances toward its preferred range",
       "ok": true,
-      "detail": "z 6.23 (held at preferred range)"
+      "detail": "z 8.36 start z 8.46"
     },
     {
       "section": "Enemy AI, damage to player & shield regen",
       "name": "Enemy fire damages shield/health",
       "ok": true,
-      "detail": "taken 57.0, hp 100 sh 15"
+      "detail": "taken 67.0, hp 100 sh 5"
     },
     {
       "section": "Enemy AI, damage to player & shield regen",
@@ -518,7 +518,7 @@
       "section": "Enemy AI, damage to player & shield regen",
       "name": "Boss attacks damage the player",
       "ok": true,
-      "detail": "taken 114.0 hp 93 sh 0"
+      "detail": "taken 124.0 hp 93 sh 0"
     },
     {
       "section": "Enemy AI, damage to player & shield regen",
@@ -566,7 +566,7 @@
       "section": "Explosive barrels",
       "name": "Point-blank barrel blast hurts the player",
       "ok": true,
-      "detail": "taken 225.8"
+      "detail": "taken 200.0"
     },
     {
       "section": "Pickups & drops",
@@ -716,19 +716,19 @@
       "section": "Full 5-wave run → boss → victory",
       "name": "Results stats populated",
       "ok": true,
-      "detail": "{\"kills\":48,\"score\":18728,\"acc\":0,\"time\":58}"
+      "detail": "{\"kills\":48,\"score\":18872,\"acc\":0,\"time\":58}"
     },
     {
       "section": "Full 5-wave run → boss → victory",
       "name": "Best score persisted",
       "ok": true,
-      "detail": "best 18728"
+      "detail": "best 18872"
     },
     {
       "section": "Full 5-wave run → boss → victory",
       "name": "Results DOM mirrors result data",
       "ok": true,
-      "detail": "{\"score\":\"18,728\",\"kills\":\"48\",\"acc\":\"0%\",\"time\":\"00:58\",\"rank\":\"S+\"}"
+      "detail": "{\"score\":\"18,872\",\"kills\":\"48\",\"acc\":\"0%\",\"time\":\"00:58\",\"rank\":\"S+\"}"
     },
     {
       "section": "Redeploy from results + defeat flow",
@@ -758,7 +758,7 @@
       "section": "Redeploy from results + defeat flow",
       "name": "Menu best score reflects record",
       "ok": true,
-      "detail": "18,728"
+      "detail": "18,872"
     },
     {
       "section": "Console health",

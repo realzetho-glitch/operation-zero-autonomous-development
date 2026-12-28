@@ -33,6 +33,23 @@ node tests/smoke.mjs http://127.0.0.1:4173/
 
 All suites exit with a non-zero code when any check fails and print a per-section checklist.
 
+## 0. Flow audit — `tests/flow.mjs` (14 checks)
+
+Single-page audit of the boot sequence with a real Chromium page:
+
+| Check | What is verified |
+| --- | --- |
+| Menu visible | Main menu screen shown, loading curtain dismissed, boot state `menu` |
+| HUD hidden on menu | In-game HUD not present while in the menu |
+| WebGL 2 context | Renderer initializes (Three.js WebGL2) |
+| Viewmodel scenes initialized | rifle/shotgun/smg viewmodels present |
+| Deploy starts a run | `#btn-deploy` click transitions to `state=playing`, menu hidden, HUD shown, rifle viewmodel visible, player rig hidden (FPS mode) |
+| V switches to third person | Camera mode becomes `tps`, rig visible, viewmodel hidden |
+| V switches back | Camera mode becomes `fps`, viewmodel visible |
+| No console errors | Zero console errors / page errors |
+
+**Latest result: 14 / 14 checks passed.**
+
 ## 1. Gameplay end-to-end suite — `tests/smoke.mjs` (128 checks)
 
 One Chromium page at 1280×720, `?quality=low&difficulty=soldier`, deterministic `Math.random`, real keyboard/mouse/button events interleaved with manual stepping.
@@ -49,7 +66,7 @@ One Chromium page at 1280×720, `?quality=low&difficulty=soldier`, deterministic
 | Reload & ammo | 8 | `R` starts reload (ring + crosshair state + viewmodel animation); reload refills from reserve; firing the last round auto-reloads; auto reload completes with partial reserve; firing with an empty reserve warns with `OUT OF AMMO` and does not fire; hint hides afterwards. |
 | Aim down sights | 5 | RMB engages ADS (blend, FOV 78→52, viewmodel FOV→44, viewmodel moves to optic-aligned pose, crosshair ADS class); releasing returns to hip fire. |
 | Shotgun & SMG | 8 | Shotgun fires exactly one shell per trigger pull even when held; pellets damage a Juggernaut at close range; pump animates and returns; SMG fires ≥ 4 rounds in 0.4 s with correct ammo use. |
-| Enemy AI, damage to player & shield regen | 9 | Grunt advances to preferred range; enemy fire damages shield/health; player survives 6 s of standard fire; shield does not regen during the delay and does regen afterwards; boss spawn triggers banner + boss bar; boss attacks damage the player; spawn grace blocks damage; shield absorbs before health. |
+| Enemy AI, damage to player & shield regen | 9 | Grunt advances toward its preferred range (grunt prefers z ∈ [7, 14]); enemy fire damages shield/health; player survives 6 s of standard fire; shield does not regen during the delay and does regen afterwards; boss spawn triggers banner + boss bar; boss attacks damage the player; spawn grace blocks damage; shield absorbs before health. |
 | Explosive barrels | 6 | World has live barrels with 40 HP; shooting a barrel detonates it; explosion damages enemies; chain reaction detonates a nearby barrel; barrel kills award score with `FUEL BARREL` kill-feed credit; point-blank blast hurts the player. |
 | Pickups & drops | 8 | Health +30, shield +25, ammo refills all reserves; full-health pickup stays on the ground; uncollected pickups expire; heavy always drops a pickup; boss drops health + ammo + shield and shows `WARDEN ZERO DOWN` banner. |
 | Score streak & combo HUD | 5 | Rapid kills increment streak; score scales with the streak multiplier; best streak tracked; combo HUD shows ×3; streak expires after timeout. |
