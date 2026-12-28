@@ -1,0 +1,776 @@
+{
+  "base": "http://127.0.0.1:5173/",
+  "passed": 128,
+  "total": 128,
+  "failed": 0,
+  "results": [
+    {
+      "section": "Boot & menu",
+      "name": "Game boots in menu state",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Boot & menu",
+      "name": "Loading curtain dismissed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Boot & menu",
+      "name": "Menu visible and HUD hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Boot & menu",
+      "name": "WebGL 2 context active",
+      "ok": true,
+      "detail": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    {
+      "section": "Boot & menu",
+      "name": "Three weapons registered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Boot & menu",
+      "name": "Loadout preview populated",
+      "ok": true,
+      "detail": "3 cards"
+    },
+    {
+      "section": "Boot & menu",
+      "name": "Document title present",
+      "ok": true,
+      "detail": "OPERATION ZERO"
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Settings modal opens from menu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Quality select updates settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Sensitivity slider updates settings",
+      "ok": true,
+      "detail": "1.6"
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Master volume slider updates settings",
+      "ok": true,
+      "detail": "0.5"
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Show FPS checkbox toggles",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Settings persisted to localStorage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Settings modal closes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Manual modal opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Difficulty card selects elite",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Menu settings, difficulty & manual",
+      "name": "Deploy button reflects difficulty",
+      "ok": true,
+      "detail": "ELITE · BRUTAL ASSAULT"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Deploy starts a run",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Wave 1 starts",
+      "ok": true,
+      "detail": "remaining 5"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "HUD shown / menu hidden",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Player spawns at full health/shield",
+      "ok": true,
+      "detail": "100/50"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Starts in FPS with rifle",
+      "ok": true,
+      "detail": "rifle 30/150"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Viewmodel visible in FPS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Wave banner shown on deploy",
+      "ok": true,
+      "detail": "WAVE 01 / 05\n          FIRST CONTACT\n          Hostile recon"
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Wave banner has .show class at start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Deploy & initial state",
+      "name": "Wave banner clears after a few seconds",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "W moves forward (-Z)",
+      "ok": true,
+      "detail": "dz=-5.67"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "Walk speed near configured value",
+      "ok": true,
+      "detail": "5.70"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "Shift+W sprints faster",
+      "ok": true,
+      "detail": "speed 8.40 z 15.02"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "D strafes right (+X) without turning",
+      "ok": true,
+      "detail": "x=3.36"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "Space jumps (leaves ground)",
+      "ok": true,
+      "detail": "y=1.32 vy=3.70"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "Gravity lands the player",
+      "ok": true,
+      "detail": "y=0.000"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "World collision blocks walking through buildings",
+      "ok": true,
+      "detail": "stopped at z=-12.73"
+    },
+    {
+      "section": "Movement, jump, sprint, collision",
+      "name": "Look input rotates camera yaw/pitch",
+      "ok": true,
+      "detail": "yawΔ=-0.528 pitch=0.161"
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "V switches to third-person",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "TPS shows character rig and hides viewmodel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "TPS camera pulls back behind player",
+      "ok": true,
+      "detail": "camZ=-9.18 playerZ=-12.73"
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "Body gets tps-mode class",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "V switches back to first-person",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Camera toggle (FPS ⇄ TPS)",
+      "name": "FPS camera sits at eye height",
+      "ok": true,
+      "detail": "camY=1.69"
+    },
+    {
+      "section": "Weapon switching",
+      "name": "Digit2 equips shotgun",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Weapon switching",
+      "name": "Active weapon slot UI updates",
+      "ok": true,
+      "detail": "slot 2 ammo 6/30"
+    },
+    {
+      "section": "Weapon switching",
+      "name": "Q cycles to SMG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Weapon switching",
+      "name": "E cycles back to shotgun",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Weapon switching",
+      "name": "HUD weapon slot click equips SMG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Weapon switching",
+      "name": "HUD weapon slot click equips rifle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Weapon switching",
+      "name": "Switching while switching is ignored",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Grunt spawns then becomes active",
+      "ok": true,
+      "detail": "active hp 72/72"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Mouse hold fires automatic rifle",
+      "ok": true,
+      "detail": "3 shots, mag 27"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Bullets hit the enemy and deal damage",
+      "ok": true,
+      "detail": "2 hit(s), 54 dmg"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Tracer & hitmarker feedback fire on a hit",
+      "ok": true,
+      "detail": "tracers 1, hitmarker true"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Enemy dies from gunfire",
+      "ok": true,
+      "detail": "kills 1"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Score awarded and HUD updated",
+      "ok": true,
+      "detail": "score 100 hud \"100\""
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Kill feed & HUD kills update",
+      "ok": true,
+      "detail": "feed \"▸AR-7·RAIDER\""
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Kill hitmarker fires",
+      "ok": true,
+      "detail": "hitmarker show kill"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Headshot deals multiplied damage",
+      "ok": true,
+      "detail": "hp 22/72 (from 72)"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Head hitmarker style triggers",
+      "ok": true,
+      "detail": "hitmarker show head"
+    },
+    {
+      "section": "Rifle firing, hit detection & kills",
+      "name": "Headshot kill counter increments",
+      "ok": true,
+      "detail": "headshots 1"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "R starts reload",
+      "ok": true,
+      "detail": "1.30/1.65"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Reload ring & crosshair state appear",
+      "ok": true,
+      "detail": "ring true cross \"crosshair reloading\""
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Viewmodel animates during reload",
+      "ok": true,
+      "detail": "Δy=-0.028"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Reload refills magazine from reserve",
+      "ok": true,
+      "detail": "30/34"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Firing the last round auto-reloads",
+      "ok": true,
+      "detail": "mag 0, reloadT 1.53"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Auto reload completes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Empty weapon warns and does not fire",
+      "ok": true,
+      "detail": "EMPTY: OUT OF AMMO — SWITCH WEAPON"
+    },
+    {
+      "section": "Reload & ammo",
+      "name": "Hint hides again after its duration",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Aim down sights",
+      "name": "RMB engages ADS",
+      "ok": true,
+      "detail": "blend 1.00"
+    },
+    {
+      "section": "Aim down sights",
+      "name": "ADS narrows FOV to weapon value",
+      "ok": true,
+      "detail": "fov 52.0 view 44.0"
+    },
+    {
+      "section": "Aim down sights",
+      "name": "Viewmodel moves to optic-aligned ADS pose",
+      "ok": true,
+      "detail": "pos 0.00,-0.23,-0.46"
+    },
+    {
+      "section": "Aim down sights",
+      "name": "Crosshair switches to ADS style",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Aim down sights",
+      "name": "Releasing RMB returns to hip fire",
+      "ok": true,
+      "detail": "ads 0.00 fov 78.0"
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Digit2 shotgun equipped",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Shotgun fires one shell per trigger pull",
+      "ok": true,
+      "detail": "Δshots 1 mag 5 (held: 5)"
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Shotgun pellets damage enemy at close range",
+      "ok": true,
+      "detail": "hp 175/310"
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Shotgun pump animates after firing",
+      "ok": true,
+      "detail": "pumpT 0.34 Δz 0.093"
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Pump returns to battery",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "Second trigger pull fires second shell",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "SMG equipped and fires rapidly",
+      "ok": true,
+      "detail": "mag 31 shots 5"
+    },
+    {
+      "section": "Shotgun & SMG",
+      "name": "SMG high fire-rate (>= 4 rounds in 0.4s)",
+      "ok": true,
+      "detail": "5 shots"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Enemy advances on the player",
+      "ok": true,
+      "detail": "z 6.23 (held at preferred range)"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Enemy fire damages shield/health",
+      "ok": true,
+      "detail": "taken 57.0, hp 100 sh 15"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Player survives standard grunt fire for 6s",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Shield does not regen immediately after damage",
+      "ok": true,
+      "detail": "after 4s: 10.0"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Shield regenerates after delay",
+      "ok": true,
+      "detail": "after 7.5s: 42.0"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Boss spawn triggers boss banner & boss bar",
+      "ok": true,
+      "detail": "WARNING // BOSS INBOUND WARDEN ZERO Jump over the purple sho"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Boss attacks damage the player",
+      "ok": true,
+      "detail": "taken 114.0 hp 93 sh 0"
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Spawn grace blocks damage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Enemy AI, damage to player & shield regen",
+      "name": "Shield absorbs damage before health",
+      "ok": true,
+      "detail": "{\"sh\":10,\"hp\":100}"
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "World has live explosive barrels with HP",
+      "ok": true,
+      "detail": "9/9"
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "Shooting a fuel barrel detonates it",
+      "ok": true,
+      "detail": "{\"exploded\":true,\"alive\":false,\"visible\":false,\"hp\":-14}"
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "Barrel explosion damages enemies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "Chain reaction detonates nearby barrels",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "Barrel kills award score and kill feed credit",
+      "ok": true,
+      "detail": "kills 1 feed \"✸FUEL BARREL·RAIDER\""
+    },
+    {
+      "section": "Explosive barrels",
+      "name": "Point-blank barrel blast hurts the player",
+      "ok": true,
+      "detail": "taken 225.8"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Health pickup heals +30 (clamped)",
+      "ok": true,
+      "detail": "hp 70"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Shield pickup restores +25",
+      "ok": true,
+      "detail": "shield 35"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Ammo pickup refills all weapon reserves",
+      "ok": true,
+      "detail": "{\"r\":55,\"s\":9,\"m\":71,\"left\":0}"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Pickup at full health is left on the ground",
+      "ok": true,
+      "detail": "left 1"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Uncollected pickups expire",
+      "ok": true,
+      "detail": "left 0"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Heavy guarantees a pickup drop",
+      "ok": true,
+      "detail": "0 → 1"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Boss drops health + ammo + shield",
+      "ok": true,
+      "detail": "health,health,ammo,shield"
+    },
+    {
+      "section": "Pickups & drops",
+      "name": "Boss death banner announces target down",
+      "ok": true,
+      "detail": "TARGET ELIMINATED WARDEN ZERO DOWN Mop up the remaining host"
+    },
+    {
+      "section": "Score streak & combo HUD",
+      "name": "Streak increments on rapid kills",
+      "ok": true,
+      "detail": "streak 3"
+    },
+    {
+      "section": "Score streak & combo HUD",
+      "name": "Kill score scales with streak multiplier",
+      "ok": true,
+      "detail": "base 100, scores 100 / 210 / 330"
+    },
+    {
+      "section": "Score streak & combo HUD",
+      "name": "Best streak tracked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Score streak & combo HUD",
+      "name": "Combo HUD shows ×3",
+      "ok": true,
+      "detail": "\"x3\""
+    },
+    {
+      "section": "Score streak & combo HUD",
+      "name": "Streak expires after timeout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Escape pauses the game",
+      "ok": true,
+      "detail": "paused"
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Pause screen shown, HUD stays behind overlay, input disabled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Game simulation frozen while paused",
+      "ok": true,
+      "detail": "{\"dt\":0,\"dx\":0}"
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Resume button returns to play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Restart resets run from pause",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Restart re-opens HUD",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Pause, resume, restart, quit",
+      "name": "Abort to menu cleans up the run",
+      "ok": true,
+      "detail": "{\"state\":\"menu\",\"menu\":true,\"hudHidden\":true,\"enemies\":0,\"pickups\":0,\"barrelsAlive\":true}"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "All five waves progress sequentially",
+      "ok": true,
+      "detail": "[1,2,3,4]"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Boss (Warden Zero) spawns in final wave",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Victory triggers after final wave",
+      "ok": true,
+      "detail": "ending → victory"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Results screen shown with rank",
+      "ok": true,
+      "detail": "title \"VICTORY\" rank S+"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Results stats populated",
+      "ok": true,
+      "detail": "{\"kills\":48,\"score\":18728,\"acc\":0,\"time\":58}"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Best score persisted",
+      "ok": true,
+      "detail": "best 18728"
+    },
+    {
+      "section": "Full 5-wave run → boss → victory",
+      "name": "Results DOM mirrors result data",
+      "ok": true,
+      "detail": "{\"score\":\"18,728\",\"kills\":\"48\",\"acc\":\"0%\",\"time\":\"00:58\",\"rank\":\"S+\"}"
+    },
+    {
+      "section": "Redeploy from results + defeat flow",
+      "name": "Redeploy button starts a fresh run",
+      "ok": true,
+      "detail": "{\"state\":\"playing\",\"waveIndex\":0,\"score\":0,\"resultsHidden\":true,\"hud\":true}"
+    },
+    {
+      "section": "Redeploy from results + defeat flow",
+      "name": "Lethal damage kills the player and ends run",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Redeploy from results + defeat flow",
+      "name": "Defeat screen shows failure results",
+      "ok": true,
+      "detail": "title \"OPERATION FAILED\" rank D"
+    },
+    {
+      "section": "Redeploy from results + defeat flow",
+      "name": "Results → Main Menu returns to menu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Redeploy from results + defeat flow",
+      "name": "Menu best score reflects record",
+      "ok": true,
+      "detail": "18,728"
+    },
+    {
+      "section": "Console health",
+      "name": "No console errors or uncaught exceptions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Console health",
+      "name": "No unexpected console warnings",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

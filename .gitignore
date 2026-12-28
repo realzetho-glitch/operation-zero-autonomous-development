@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.vite/
+*.log
+.ade/tmp/
+tests/artifacts/*
+!tests/artifacts/smoke-results.json
+!tests/artifacts/touch-results.json
+tests/screenshots/
+test-results/
+.DS_Store

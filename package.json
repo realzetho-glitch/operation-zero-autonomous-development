@@ -1,0 +1,26 @@
+{
+  "name": "operation-zero",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "OPERATION ZERO — a stylized 3D wave-defense shooter built with Three.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "test": "node tests/smoke.mjs",
+    "test:e2e": "node tests/smoke.mjs",
+    "test:touch": "node tests/touch.mjs",
+    "test:visual": "node tests/visual.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/lilita-one": "^6.0.0",
+    "@fontsource/rajdhani": "^6.0.0",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

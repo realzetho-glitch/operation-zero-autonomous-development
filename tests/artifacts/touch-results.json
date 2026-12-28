@@ -1,0 +1,206 @@
+{
+  "base": "http://127.0.0.1:5173/",
+  "passed": 33,
+  "total": 33,
+  "failed": 0,
+  "results": [
+    {
+      "section": "Tablet boot & touch detection",
+      "name": "Touch UI active on touch device",
+      "ok": true,
+      "detail": "{\"state\":\"menu\",\"bodyTouch\":true,\"layerDisplay\":\"block\",\"coarse\":true,\"touchMode\":\"on\",\"deployVisible\":true}"
+    },
+    {
+      "section": "Tablet boot & touch detection",
+      "name": "Coarse pointer detected",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Tablet boot & touch detection",
+      "name": "Deploy button visible on tablet menu",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Tablet boot & touch detection",
+      "name": "Tap DEPLOY starts the run",
+      "ok": true,
+      "detail": "playing"
+    },
+    {
+      "section": "Floating joystick",
+      "name": "Thumb inside left zone grabs the floating joystick",
+      "ok": true,
+      "detail": "target=joy-zone active=true"
+    },
+    {
+      "section": "Floating joystick",
+      "name": "Dragging right moves the player right (+X)",
+      "ok": true,
+      "detail": "x=2.46 move=(1.00,0.00)"
+    },
+    {
+      "section": "Floating joystick",
+      "name": "Releasing the thumb stops movement & hides the stick",
+      "ok": true,
+      "detail": "{\"mx\":0,\"my\":0,\"active\":false,\"x\":2.8347972103799255,\"joyId\":null}"
+    },
+    {
+      "section": "Floating joystick",
+      "name": "Dragging up moves forward (-Z)",
+      "ok": true,
+      "detail": "z=11.27 my=1.00"
+    },
+    {
+      "section": "Look drag",
+      "name": "Right-side drag rotates the view",
+      "ok": true,
+      "detail": "Δyaw=-0.51 Δpitch=-0.16"
+    },
+    {
+      "section": "Look drag",
+      "name": "Look drag releases cleanly",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Holding FIRE shoots the rifle",
+      "ok": true,
+      "detail": "3 shots, mag 27"
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "FIRE button shows pressed state & uses touch mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Tapping ADS toggles aim-down-sights on",
+      "ok": true,
+      "detail": "blend 1.00 fov 52.0"
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Tapping ADS again returns to hip fire",
+      "ok": true,
+      "detail": "blend 0.00 fov 78.0"
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Tapping reload starts a reload",
+      "ok": true,
+      "detail": "1.35/1.65"
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Reload completes and refills magazine",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Tapping jump leaves the ground",
+      "ok": true,
+      "detail": "y=1.32 vy=3.70"
+    },
+    {
+      "section": "Touch action buttons (FIRE / ADS / RELOAD / JUMP)",
+      "name": "Player lands again",
+      "ok": true,
+      "detail": "y=0.000"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "Partial joystick tilt walks at analog speed without sprinting",
+      "ok": true,
+      "detail": "speed 3.86 my 0.80"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "SPRINT toggle boosts movement speed",
+      "ok": true,
+      "detail": "walk 3.86 → sprint 5.69"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "SPRINT toggle turns off",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "Full stick deflection auto-sprints",
+      "ok": true,
+      "detail": "my 0.98"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "CAM switches to third person on tablet",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "CAM switches back to first person",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "SWAP cycles to the shotgun",
+      "ok": true,
+      "detail": "shotgun \"BREACHER 12\""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "SWAP cycles to the SMG",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "SWAP cycles back to the rifle",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "II button pauses the game",
+      "ok": true,
+      "detail": "{\"state\":\"paused\",\"screen\":true,\"enabled\":false}"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "RESUME returns to play",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "Touch controls do not overlap HUD blocks",
+      "ok": true,
+      "detail": "{\"#btn-fire\":104,\"#btn-ads\":62,\"#btn-reload\":58,\"#btn-jump\":62,\"#btn-sprint\":56,\"#btn-camera\":52,\"#btn-swap\":58,\"#btn-touch-pause\":46}"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "Touch buttons meet minimum tap size (>= 36px)",
+      "ok": true,
+      "detail": "{\"#btn-fire\":104,\"#btn-ads\":62,\"#btn-reload\":58,\"#btn-jump\":62,\"#btn-sprint\":56,\"#btn-camera\":52,\"#btn-swap\":58,\"#btn-touch-pause\":46}"
+    },
+    {
+      "section": "Sprint, camera, weapon swap & pause",
+      "name": "Portrait orientation shows rotate-device prompt",
+      "ok": true,
+      "detail": "{\"exists\":true,\"display\":\"flex\",\"playing\":true}"
+    },
+    {
+      "section": "Console health",
+      "name": "No console errors or uncaught exceptions (touch run)",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
